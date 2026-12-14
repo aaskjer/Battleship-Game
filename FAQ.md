@@ -293,8 +293,8 @@ the window again and answer **Yes**, or put the DLL from the
 Yes. The pencil at the bottom left switches to the customise mode: drag a field onto another to reorder it, onto
 a page in the rail to move it there, right-click for *Rename*, *Hide* and *Move to page*; pages can be renamed,
 reordered, given another icon or hidden the same way. The bar on top picks the accent colour, and *Reset layout*
-puts everything back. It all lives in `uiframework.layout.json` next to `BSG-Settings.json`, so an update of the
-game never undoes it. A hidden field keeps its value.
+puts everything back. It all lives in `UIFramework\uiframework.layout.json` next to `BSG-Settings.json`, so an
+update of the game never undoes it. A hidden field keeps its value.
 
 ### I updated and my settings file looks different.
 `BSG-Settings.json` keys are camelCase since 2.0.0, and the percentages are stored as percent. Your old file is
